@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>필라인 스킨케어 | 대전 지족동·노은역 실면도 · 피부관리</title>
-<meta name="description" content="대전 유성구 지족동·노은역 3번 출구 291m, 필라인 스킨케어. 실면도 시그니처 케어와 실면도+MTS, 남자 실면도, 속눈썹펌, 쥐젖·비립종 상담 관리. 네이버 예약 바로확정 · 매장 앞 무료 주차 · 월–토 10:00–18:00 (일요일 휴무).">
+<meta name="description" content="대전 유성구 지족동·노은역 3번 출구 291m, 필라인 스킨케어. 실면도 시그니처 케어와 실면도+MTS, 남자 실면도, 속눈썹펌, 쥐젖·비립종 상담 관리. 네이버 예약 바로확정 · 매장 앞 무료 주차 · 월–토 09:00–20:00 (일요일 휴무).">
 <meta name="keywords" content="필라인, 필라인스킨케어, 대전 실면도, 지족동 피부관리, 노은역 피부관리, 유성구 에스테틱, 속눈썹펌">
 <meta name="author" content="필라인스킨케어">
 <meta name="robots" content="index, follow">
@@ -70,8 +70,8 @@
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "10:00",
-      "closes": "18:00"
+      "opens": "09:00",
+      "closes": "20:00"
     }
   ],
   "areaServed": ["대전광역시 유성구", "지족동", "노은역"],
@@ -124,13 +124,13 @@
   ==========================================================================
   필라인 공개 웹사이트 · GitHub Pages: https://feelline-sketch.github.io/
   --------------------------------------------------------------------------
-  · 영업시간(월–토 10:00–18:00 · 일요일 휴무)을 바꿀 때 함께 고칠 곳:
+  · 영업시간(월–토 09:00–20:00 · 일요일 휴무)을 바꿀 때 함께 고칠 곳:
       1) 상단 facts-grid의 "영업시간"
       2) 오시는 길 섹션의 hours-band (.hours-main / .hours-sub)
       3) 예약 섹션 reserve-meta의 "예약 시간표"
       4) 푸터 .foot-line
       5) <head>의 meta description · JSON-LD openingHoursSpecification
-      6) 스크립트의 SLOTS (예약 준비 메모 시간 슬롯 · 현재 네이버 예약 기준 09:00–16:30)
+      6) 스크립트의 SLOTS (예약 준비 메모 시간 슬롯 · 09:00–19:00, 1시간 시술 기준)
   · 검색 등록·배포 안내는 같은 폴더의 README.md 참고.
   ==========================================================================
 -->
@@ -1479,7 +1479,7 @@ h2.title {
   <dl class="facts-grid" aria-label="한눈에 보는 필라인">
     <div class="fact">
       <dt>영업시간</dt>
-      <dd>월–토 10:00 – 18:00</dd>
+      <dd>월–토 09:00 – 20:00</dd>
     </div>
     <div class="fact">
       <dt>휴무</dt>
@@ -1645,7 +1645,7 @@ h2.title {
       </header>
 
       <div class="hours-band">
-        <p class="hours-main">월–토 10:00 – 18:00</p>
+        <p class="hours-main">월–토 09:00 – 20:00</p>
         <p class="hours-sub">일요일 정기 휴무</p>
       </div>
       <p class="hours-src">방문 전 예약 또는 전화로 확인하시면 더욱 편리하게 이용하실 수 있습니다.</p>
@@ -1768,7 +1768,7 @@ h2.title {
         </li>
         <li>
           <strong>예약 시간표</strong>
-          오전 9:00 – 오후 4:30, 30분 간격 (1시간 시술 기준)
+          오전 9:00 – 오후 7:00, 30분 간격 (1시간 시술 기준)
         </li>
         <li>
           <strong>예약 시간 외</strong>
@@ -1865,7 +1865,7 @@ h2.title {
   <div class="inner">
     <p class="foot-brand">FEEL LINE</p>
     <p class="foot-name">필라인</p>
-    <p class="foot-line">대전 유성구 은구비서로24번길 21, 1층 · 10:00–18:00 (일요일 휴무)</p>
+    <p class="foot-line">대전 유성구 은구비서로24번길 21, 1층 · 09:00–20:00 (일요일 휴무)</p>
     <p class="foot-meta">상호 필라인스킨케어 · 피부미용업 인허가 2016. 07. 29</p>
     <p class="foot-meta">일부 분위기 이미지는 이해를 돕기 위한 연출 이미지이며, 매장 전경 사진은 실제 매장입니다. 방문 전 예약·전화로 일정을 확인해 주세요.</p>
     <div class="foot-links">
@@ -1899,7 +1899,7 @@ h2.title {
   ];
 
   var SLOTS = [];
-  for (var m = 9 * 60; m <= 16 * 60 + 30; m += 30) {
+  for (var m = 9 * 60; m <= 19 * 60; m += 30) {
     var hh = Math.floor(m / 60), mm = m % 60;
     SLOTS.push(String(hh).padStart(2, "0") + ":" + String(mm).padStart(2, "0"));
   }
