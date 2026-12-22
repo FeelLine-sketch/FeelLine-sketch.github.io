@@ -1,0 +1,6 @@
+# 필라인 스킨케어 · 공개 웹사이트 (GitHub Pages)
+# https://feelline-sketch.github.io/
+User-agent: *
+Allow: /
+
+Sitemap: https://feelline-sketch.github.io/sitemap.xml
